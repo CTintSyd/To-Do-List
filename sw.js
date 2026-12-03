@@ -1,7 +1,7 @@
 /* Offline support: keep the app's own files on the device and serve them from there first.
    Each launch also fetches fresh copies in the background, so updates arrive on the next open.
    Firebase traffic (other domains) is never touched here; Firestore keeps its own offline copy. */
-const VERSION = "todo-v1";
+const VERSION = "todo-v2";
 const SHELL = ["./", "index.html", "app.js", "config.js", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 
